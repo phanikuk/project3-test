@@ -14,9 +14,9 @@ export default defineNuxtConfig({
       "/static-test": { prerender: true },
     },
   },
-  // experimental: {
-  //   defaults: {
-  //     nuxtLink: {
+   experimental: {
+     payloadExtraction: false,
+   },
   //     trailingSlash: "append"
   //     }
   //   }
