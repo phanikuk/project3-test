@@ -17,13 +17,13 @@ export default defineNuxtConfig({
   experimental: {
     defaults: {
       nuxtLink: {
-        trailingSlash: "append"
+      //  trailingSlash: "append"
       }
     }
   },
   router: {
     options: {
-      strict: true
+    //  strict: true
     }
   },
   css: ["vuetify/styles", "@mdi/font/css/materialdesignicons.css"],
