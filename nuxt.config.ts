@@ -14,18 +14,18 @@ export default defineNuxtConfig({
       "/static-test": { prerender: true },
     },
   },
-  experimental: {
-    defaults: {
-      nuxtLink: {
-      //  trailingSlash: "append"
-      }
-    }
-  },
-  router: {
-    options: {
-    //  strict: true
-    }
-  },
+  // experimental: {
+  //   defaults: {
+  //     nuxtLink: {
+  //     trailingSlash: "append"
+  //     }
+  //   }
+  // },
+  // router: {
+  //   options: {
+  //    strict: true
+  //   }
+  // },
   css: ["vuetify/styles", "@mdi/font/css/materialdesignicons.css"],
   build: {
     transpile: ["vuetify"],
